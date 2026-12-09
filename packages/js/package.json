@@ -23,7 +23,7 @@
     "test": "node --test test/index.test.js"
   },
   "dependencies": {
-    "re2js": "2.8.6",
+    "re2js": "2.8.7",
     "yaml": "2.9.1"
   },
   "repository": {
