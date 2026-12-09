@@ -14,6 +14,7 @@
 - `scripts/setup-release.sh` walks through each registry's one-time setup and stores what the release
   workflow needs.
 - `conformance/patterns.tsv`: every language must refuse and accept the same patterns.
+- re2js 2.8.7 (was 2.8.6), which fixes two security alerts.
 
 ## 0.1.0 (not yet published)
 
